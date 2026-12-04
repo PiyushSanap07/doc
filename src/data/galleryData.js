@@ -11,6 +11,8 @@ import img9 from '../assets/galleryimages/gallery(9).jpeg';
 import img10 from '../assets/galleryimages/gallery(10).jpeg';
 import img11 from '../assets/galleryimages/gallery(11).jpeg';
 import img12 from '../assets/galleryimages/gallery(12).jpeg';
+import clinic1 from '../assets/clinic.jpeg';
+import clinic3 from '../assets/clinic2.jpeg';
 
 export const galleryCategories = [
   {
@@ -21,6 +23,8 @@ export const galleryCategories = [
     icon: 'Building2',
     color: 'primary',
     photos: [
+      { id: 'cl1', image: clinic1, title: 'Clinic View 1', caption: 'A look inside our modern dermatology clinic' },
+      { id: 'cl3', image: clinic3, title: 'Clinic View 3', caption: 'Dedicated care environment at our Nashik clinic' },
       { id: 'c1', image: img1, title: 'Reception Area', caption: 'Welcoming entrance with modern aesthetics' },
       { id: 'c2', image: img2, title: 'Consultation Chamber', caption: 'Private consultation with advanced diagnostic tools' },
       { id: 'c3', image: img3, title: 'Treatment Room', caption: 'Fully equipped procedure suite' },
