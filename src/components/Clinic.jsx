@@ -3,7 +3,8 @@ import { motion } from 'framer-motion';
 import { MapPin, Clock, Phone, ExternalLink } from 'lucide-react';
 import { doctorData } from '../data/portfolioData';
 import SectionLabel from './SectionLabel';
-import clinicImg from '../assets/images/Clinic.jpeg';
+import clinicMainImg from '../assets/clinic2.jpeg';
+import clinicImg2 from '../assets/clinic.jpeg';
 
 const Clinic = () => {
   return (
@@ -11,7 +12,7 @@ const Clinic = () => {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
 
-          {/* Clinic image */}
+          {/* Clinic images */}
           <motion.div
             className="lg:col-span-5"
             initial={{ opacity: 0, y: 20 }}
@@ -21,14 +22,25 @@ const Clinic = () => {
           >
             <div className="relative">
               <div aria-hidden className="hidden sm:block absolute -inset-3 border border-gold/25 pointer-events-none" />
-              <div className="relative w-full aspect-[3000/1633] overflow-hidden bg-cream border border-line">
-                <img
-                  src={clinicImg}
-                  alt="Dr Neha Shinde Skin Clinic"
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-700"
-                />
+              <div className="relative grid grid-cols-1 gap-3 sm:gap-4">
+                <div className="overflow-hidden bg-cream border border-line aspect-[4/3]">
+                  <img
+                    src={clinicMainImg}
+                    alt="Dr Neha Shinde Skin Clinic interior"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-700"
+                  />
+                </div>
+                <div className="overflow-hidden bg-cream border border-line aspect-[4/3]">
+                  <img
+                    src={clinicImg2}
+                    alt="Clinic treatment area"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-700"
+                  />
+                </div>
               </div>
             </div>
           </motion.div>
