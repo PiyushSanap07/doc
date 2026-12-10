@@ -158,16 +158,14 @@ const Services = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease }}
             >
-              <SectionLabel>OUR CLINICAL OFFERINGS</SectionLabel>
+              <SectionLabel>BESPOKE TREATMENTS</SectionLabel>
               <h1 className="mt-5 max-w-3xl font-display text-[2rem] xs:text-[2.4rem] sm:text-5xl lg:text-[3.5rem] font-medium leading-[1.08] tracking-[-0.02em] text-ink">
-                Advanced care for{' '}
-                <em className="font-normal italic text-primary">
-                  skin, hair &amp; aesthetics
-                </em>
+                Clinical &amp; Aesthetic{' '}
+                <em className="font-normal italic text-primary">Services</em>
               </h1>
               <p className="mt-5 max-w-2xl text-sm sm:text-base text-muted leading-[1.85]">
-                Explore consultation-led dermatology, hair restoration and aesthetic
-                treatments, tailored to your skin type, concern and goals.
+                Explore our curated selection of medical dermatology, non-invasive facial enhancements,
+                and state-of-the-art laser solutions designed for luminous results.
               </p>
             </motion.div>
 

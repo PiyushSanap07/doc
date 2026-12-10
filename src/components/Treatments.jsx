@@ -10,33 +10,33 @@ import SectionLabel from './SectionLabel';
 const FEATURED = [
   {
     slug: 'acne-peel',
-    title: 'Acne & Acne Scars',
-    blurb: 'Medical acne control, chemical peels and laser resurfacing for lasting clarity.',
+    title: 'Clinical Dermatology',
+    blurb: 'Expert diagnoses and evidence-based treatments for persistent acne, eczema, psoriasis, hyperpigmentation, and skin allergies.',
   },
   {
     slug: 'yellow-peel',
-    title: 'Pigmentation & Skin Tone',
-    blurb: 'Targeted correction for melasma, sun spots and uneven skin tone.',
+    title: 'Cosmetic Peels & Brightening',
+    blurb: 'Medical-grade chemical peels that exfoliate, treat deep hyperpigmentation, reduce fine lines, and restore luminosity.',
   },
   {
     slug: 'prp-injection-hair',
-    title: 'Hair & Scalp Disorders',
-    blurb: 'PRP therapy, hair fall control, scalp rejuvenation and alopecia care.',
+    title: 'Trichology & Hair Restoration',
+    blurb: 'Scientific hair diagnostics, customized nutrition plans, and regenerative therapies like PRP for hair thinning and hair fall.',
   },
   {
     slug: 'fillers',
-    title: 'Cosmetic Dermatology',
-    blurb: 'Botox, fillers and micro-needling for refined, natural-looking results.',
+    title: 'Aesthetic Injectables',
+    blurb: 'Premium FDA-approved neuromodulators (Botox) and dermal fillers for natural, refreshed facial contours.',
   },
   {
     slug: 'hifu',
-    title: 'Anti-Aging Treatments',
-    blurb: 'Collagen-boosting and skin tightening protocols for visible renewal.',
+    title: 'Medi-Facials & Rejuvenation',
+    blurb: 'Indulgent medical facials such as Hydrafacial & O3+ infusions combining clinical care with relaxing luxury.',
   },
   {
     slug: 'q-switch-laser',
-    title: 'Laser Treatments',
-    blurb: 'Advanced Q-switched and fractional lasers for scars, tone and clarity.',
+    title: 'Advanced Laser Therapies',
+    blurb: 'Safe, permanent hair reduction, acne scar revision, carbon peels, and gentle skin resurfacing.',
   },
 ];
 
@@ -62,10 +62,10 @@ const Treatments = ({ onBookClick }) => {
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="max-w-xl">
-            <SectionLabel>SIGNATURE TREATMENTS</SectionLabel>
+            <SectionLabel>BESPOKE TREATMENTS</SectionLabel>
             <h2 className="mt-5 font-display text-[1.75rem] xs:text-[2rem] sm:text-4xl lg:text-[2.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink">
-              Clinical expertise across{' '}
-              <em className="font-normal italic text-primary">skin &amp; hair</em>
+              Clinical &amp; Aesthetic{' '}
+              <em className="font-normal italic text-primary">Services</em>
             </h2>
           </div>
 

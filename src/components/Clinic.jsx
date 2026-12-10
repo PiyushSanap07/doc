@@ -53,10 +53,9 @@ const Clinic = () => {
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.55, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
-            <SectionLabel>VISIT MY CLINIC</SectionLabel>
+            <SectionLabel>CONNECT WITH US</SectionLabel>
             <h2 className="mt-5 font-display text-[1.75rem] xs:text-[2rem] sm:text-4xl lg:text-[2.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink">
-              Let&rsquo;s take care of your{' '}
-              <em className="font-normal italic text-primary">skin &amp; health</em>
+              Visit <em className="font-normal italic text-primary">The Clinic</em>
             </h2>
 
             {/* Detail rows — hairline divided */}

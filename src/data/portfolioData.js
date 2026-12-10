@@ -3,8 +3,8 @@
   role: "Consultant Dermatologist | Cosmetologist | Trichologist | Aesthetic Physician",
   eyebrow: "SKIN • HAIR • AESTHETICS • WELLNESS",
   tagline: "Experience bespoke skin rejuvenation, clinical expertise, and advanced non-surgical aesthetics tailored to unveil your natural radiance.",
-  aboutTagline: "Medicine with knowledge. Care with purpose.",
-  aboutText: "I am Dr. Neha Shinde, a Dermatologist and Aesthetic Physician in Nashik with a passion for helping people feel confident in their skin. My approach is based on evidence-based medicine, personalized treatment plans and compassionate care.",
+  aboutTagline: "The Medical Artist",
+  aboutText: "Dr. Neha Shinde is an acclaimed Consultant Dermatologist and Aesthetic Physician with intensive training in Mumbai. She believes that beautiful skin is a reflection of overall health, custom-tailoring each cosmetic or clinical solution to individual anatomy and lifestyle.",
   
   email: "drnehashinde@gmail.com",
 

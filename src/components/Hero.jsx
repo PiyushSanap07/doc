@@ -30,15 +30,13 @@ const Hero = ({ onBookClick }) => {
             <div className="flex items-center gap-3 justify-center lg:justify-start">
               <span aria-hidden className="h-px w-6 sm:w-9 bg-gold/70" />
               <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-primary">
-                Dermatology &amp; Aesthetics · Nashik
+                Special skin deserves special treatment
               </span>
             </div>
 
             {/* Headline */}
             <h1 className="mt-6 font-display text-[2.3rem] xs:text-[2.65rem] sm:text-[3.4rem] lg:text-[4.1rem] font-medium leading-[1.07] tracking-[-0.015em] text-ink">
-              The care that nurtures your{' '}
-              <em className="font-normal italic text-primary">skin, hair</em>{' '}
-              &amp; confidence
+              Dr. Neha Shinde
             </h1>
 
             {/* Tagline */}
@@ -109,8 +107,8 @@ const Hero = ({ onBookClick }) => {
                   <Users className="h-4 w-4" />
                 </div>
                 <div className="leading-tight">
-                  <p className="text-[9px] uppercase tracking-[0.2em] text-muted-light">Approach</p>
-                  <p className="font-display text-sm sm:text-base text-ink">Consultation-led care</p>
+                  <p className="text-[9px] uppercase tracking-[0.2em] text-muted-light">Premium Clinic</p>
+                  <p className="font-display text-sm sm:text-base text-ink">Expert Care</p>
                 </div>
               </div>
             </div>

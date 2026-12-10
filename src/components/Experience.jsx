@@ -7,31 +7,31 @@ import SectionLabel from './SectionLabel';
 const testimonials = [
   {
     id: 1,
-    name: "Pooja Deshmukh",
-    treatment: "Acne & Scar Treatment",
+    name: "Ananya Mehta",
+    treatment: "Clinical Dermatology",
     rating: 5,
-    comment: "Dr. Neha took the time to explain my acne and put together a routine I could follow consistently. I felt heard at every visit.",
+    comment: "Dr. Neha Shinde completely transformed my skin health. I suffered from cystic acne for 5 years, and her patient-first diagnosis and customized medical peels cleared my skin beautifully. Highly professional!",
   },
   {
     id: 2,
-    name: "Rahul Sonawane",
-    treatment: "PRP Hair Therapy",
+    name: "Rohan Patil",
+    treatment: "Trichology & Hair Restoration",
     rating: 5,
-    comment: "The PRP sessions and the advice on hair care were explained clearly. I appreciated the ethical, honest guidance without any pressure.",
+    comment: "I visited the clinic for hair thinning. The PRP therapy session was incredibly comfortable, and Dr. Neha explained every phase of the diagnosis. I can see a visible density change in just 3 months.",
   },
   {
     id: 3,
-    name: "Snehal Kulkarni",
-    treatment: "Pigmentation & Glow",
+    name: "Shalini Kapoor",
+    treatment: "Aesthetic Injectables",
     rating: 5,
-    comment: "The chemical peel and laser toning were explained clearly before we started, and my pigmentation was reviewed carefully at each follow-up.",
+    comment: "Her aesthetic clinic is gorgeous and feels like a luxury spa. The anti-aging dermal fillers were executed with extreme precision. The result is so natural and subtle, exactly what I hoped for!",
   },
   {
     id: 4,
-    name: "Amit Patil",
-    treatment: "Eczema & Allergy Care",
+    name: "Priyanka Deshmukh",
+    treatment: "Medi-Facials & Rejuvenation",
     rating: 5,
-    comment: "After chronic skin flare-ups, I appreciated how carefully my history was reviewed and how clearly the treatment plan and follow-up were explained.",
+    comment: "I regularly get my Medi-Facials done here. The carbon laser peel treatment has given me a lasting glow, and the attention to hygiene and patient comfort is exemplary. Highly recommended!",
   },
   {
     id: 5,
@@ -65,10 +65,9 @@ const Experience = () => {
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
         >
           <div className="max-w-xl">
-            <SectionLabel>EXPERIENCE &amp; PATIENT TRUST</SectionLabel>
+            <SectionLabel>REAL TRANSFORMATIONS</SectionLabel>
             <h2 className="mt-5 font-display text-[1.75rem] xs:text-[2rem] sm:text-4xl lg:text-[2.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink">
-              Consultation-led care.{' '}
-              <em className="font-normal italic text-primary">Clear guidance.</em>
+              Patient <em className="font-normal italic text-primary">Testimonials</em>
             </h2>
           </div>
 

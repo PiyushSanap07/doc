@@ -13,20 +13,20 @@ const ABOUT_STATS = [
 
 const EXPERTISE = [
   {
-    title: 'Acne & Acne Scars',
-    desc: 'Customised medical treatments, chemical peels and laser scar resurfacing.',
+    title: 'Clinical Dermatology',
+    desc: 'Expert diagnoses and evidence-based treatments for persistent acne, eczema, psoriasis, hyperpigmentation, and skin allergies.',
   },
   {
-    title: 'Pigmentation & Skin Tone',
-    desc: 'Targeted therapy for melasma, sun spots, hyperpigmentation and uneven skin tone correction.',
+    title: 'Aesthetic Injectables',
+    desc: 'Premium FDA-approved neuromodulators (Botox) and dermal fillers for natural, refreshed facial contours.',
   },
   {
-    title: 'Hair & Scalp Disorders',
-    desc: 'PRP therapy, hair fall control, scalp rejuvenation and alopecia management.',
+    title: 'Advanced Laser Therapies',
+    desc: 'Safe, permanent hair reduction, acne scar revision, carbon peels, and gentle skin resurfacing.',
   },
   {
-    title: 'Cosmetic Dermatology',
-    desc: 'Skin glow therapies, Botox, fillers, micro-needling and skin tightening treatments.',
+    title: 'Trichology & Hair Restoration',
+    desc: 'Scientific hair diagnostics, customized nutrition plans, and regenerative therapies like PRP for hair fall.',
   },
 ];
 
@@ -46,8 +46,8 @@ const About = () => {
           >
             <SectionLabel>ABOUT THE DOCTOR</SectionLabel>
             <h2 className="mt-5 font-display text-[1.75rem] xs:text-[2rem] sm:text-4xl lg:text-[2.75rem] font-medium leading-[1.18] tracking-[-0.01em] text-ink">
-              Dr. Neha Shinde is dedicated to providing{' '}
-              <em className="font-normal italic text-primary">evidence-based dermatological care.</em>
+              Dr. Neha Shinde —{' '}
+              <em className="font-normal italic text-primary">The Medical Artist</em>
             </h2>
           </motion.div>
 
@@ -59,12 +59,12 @@ const About = () => {
             transition={{ duration: 0.55, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           >
             <p className="text-sm sm:text-base text-muted font-normal leading-[1.85] mb-4">
-              {doctorData.aboutText}
+              Bridging advanced clinical dermatology with artful non-surgical aesthetic enhancements.
             </p>
             <p className="text-sm sm:text-base text-muted font-normal leading-[1.85]">
-              With a DDV in Dermatology and a Fellowship in Aesthetic Medicine (FAM) from Mumbai, Dr. Shinde combines
-              evidence-based clinical science with a compassionate approach — ensuring every patient
-              receives a personalised treatment plan that truly fits their unique skin needs.
+              Dr. Neha Shinde is an acclaimed Consultant Dermatologist and Aesthetic Physician with
+              intensive training in Mumbai. She believes that beautiful skin is a reflection of overall
+              health, custom-tailoring each cosmetic or clinical solution to individual anatomy and lifestyle.
             </p>
           </motion.div>
         </div>
@@ -106,9 +106,9 @@ const About = () => {
           >
             <div className="flex items-end justify-between gap-6 pb-6 border-b border-line">
               <div>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">Clinical focus</p>
+                <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-gold">Our Philosophy</p>
                 <h3 className="mt-2 font-display text-xl sm:text-2xl lg:text-3xl font-medium leading-snug text-ink">
-                  Personalised care, grounded in science.
+                  Every face is a unique masterpiece.
                 </h3>
               </div>
               <span className="hidden shrink-0 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-light lg:block">

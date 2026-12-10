@@ -22,9 +22,9 @@ const Contact = () => {
       <main className="flex-1 bg-white px-4 pb-20 pt-24 sm:px-8 sm:pt-28 lg:px-12">
         <section className="mx-auto grid max-w-6xl items-start gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20">
           <div className="py-4 lg:py-12">
-            <p className="border-l-2 border-accent pl-3 text-xs font-bold uppercase tracking-[0.2em] text-primary">Contact us</p>
-            <h1 className="mt-5 max-w-lg text-4xl font-extrabold leading-tight text-navy sm:text-6xl">Talk to someone who understands skin.</h1>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-gray-600 sm:text-base">Here&apos;s how to reach us:</p>
+            <p className="border-l-2 border-accent pl-3 text-xs font-bold uppercase tracking-[0.2em] text-primary">Connect With Us</p>
+            <h1 className="mt-5 max-w-lg text-4xl font-extrabold leading-tight text-navy sm:text-6xl">Visit The Clinic</h1>
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-gray-600 sm:text-base">Book a detailed examination session or inquire about standard procedures. We look forward to welcoming you.</p>
             <ol className="mt-7 max-w-md space-y-5 text-sm leading-relaxed text-navy sm:text-base">
               <li className="flex gap-4"><span className="font-bold text-primary">01</span><span>Share your concern and what you would like to improve.</span></li>
               <li className="flex gap-4"><span className="font-bold text-primary">02</span><span>Chat with us directly on WhatsApp.</span></li>

@@ -28,7 +28,8 @@ const Footer = () => {
               {/* Clean underline accent */}
               <div className="w-12 h-[2px] bg-[#C98664] mt-1.5 mb-2.5 sm:mb-3" />
               <p className="text-[13px] sm:text-[14px] text-black leading-relaxed max-w-sm font-medium">
-                Advanced dermatology clinic for skin, hair &amp; aesthetic treatments using modern technology and personalized care.
+                Luxury clinic for advanced non-surgical aesthetics, clinical skincare, and precision
+                trichology. Dedicated to organic transformations.
               </p>
             </div>
 
