@@ -243,7 +243,7 @@ const Logo = ({ className = "w-10 h-10", showText = false }) => {
       <text
         fill="url(#nsRoseGold)"
         fontSize="12.5"
-        fontFamily="'Plus Jakarta Sans', 'Cinzel', 'Playfair Display', Georgia, serif"
+        fontFamily="'Manrope', 'Cinzel', 'Playfair Display', Georgia, serif"
         fontWeight="700"
         letterSpacing="4.8"
       >

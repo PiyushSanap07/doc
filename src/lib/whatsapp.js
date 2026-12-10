@@ -1,6 +1,6 @@
 import { doctorData } from '../data/portfolioData';
 
-export const WHATSAPP_NUMBER = doctorData.clinic.phone.replace(/[^0-9]/g, '');
+export const WHATSAPP_NUMBER = '917498314453';
 
 const CLINIC_NAME = doctorData.clinic.name;
 const SITE = 'drnehashinde.com';

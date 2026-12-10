@@ -88,7 +88,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom copyright note */}
-        <div className="pt-3 text-center text-sm sm:text-base text-black font-bold tracking-normal space-y-1 font-['Outfit',sans-serif]">
+        <div className="pt-3 text-center text-sm sm:text-base text-black font-bold tracking-normal space-y-1 font-sans">
           <p>© 2026 {doctorData.name} • All Rights Reserved</p>
           <p className="font-semibold text-black">
             Developed by{' '}

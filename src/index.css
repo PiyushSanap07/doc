@@ -22,9 +22,9 @@
   --color-gold-light: #D9C6A4;
   --color-line: #E7DBE2;
 
-  --font-display: 'Playfair Display', 'Plus Jakarta Sans', Georgia, serif;
+  --font-display: 'Playfair Display', Georgia, serif;
 
-  --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-sans: 'Manrope', 'Inter', sans-serif;
 
   --breakpoint-xs: 24rem;
 
@@ -48,9 +48,9 @@
     background-color: #FFFFFF;
     color: #000000;
     overflow-x: hidden;
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    font-family: 'Manrope', 'Inter', sans-serif;
     font-weight: 400;
-    line-height: 1.78;
+    line-height: 1.6;
   }
 
   #root {
@@ -58,10 +58,16 @@
   }
 
   h1, h2, h3, h4 {
-    font-weight: 700;
-    letter-spacing: -0.015em;
-    line-height: 1.18;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: normal;
+    line-height: 1.25;
   }
+}
+
+/* Reference typography: Playfair Display headings render at 600 */
+.font-display {
+  font-weight: 600;
 }
 
 /* Organic arch shape */

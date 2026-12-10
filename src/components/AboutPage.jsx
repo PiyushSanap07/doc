@@ -10,10 +10,10 @@ import doctorAboutImg from '../assets/images/doctor_about.jpeg';
 
 /* ─── Static Data ──────────────────────────────────────────── */
 const CLINICAL_METRICS = [
-  { value: '10+',   label: 'Years Clinical Experience' },
-  { value: 'MD',    label: 'Dermatology Specialist' },
-  { value: '500+',  label: 'Happy Patients' },
-  { value: '20+',   label: 'Published Research Papers' },
+  { value: '8+',    label: 'Years of Experience' },
+  { value: 'DDV',   label: 'Dermatology Specialist' },
+  { value: '15k+',  label: 'Happy Patients' },
+  { value: '30+',   label: 'Treatments Offered' },
 ];
 
 const SPECIALIZED_DOMAINS = [
@@ -170,11 +170,11 @@ const AboutPage = () => {
                 </h1>
 
                 <p className="text-base sm:text-[17px] text-black font-medium leading-relaxed text-justify">
-                  I am Dr. Neha Shinde, a Consultant Dermatologist, Dermatosurgeon, and Aesthetic Physician practicing in Nashik, Maharashtra. Having completed my MBBS and MD in Dermatology alongside specialized international fellowships in laser and aesthetic medicine, I established my practice on a commitment to providing evidence-driven, scientifically sound care for skin and hair health.
+                  I am Dr. Neha Shinde, a Consultant Dermatologist, Cosmetologist, Trichologist, and Aesthetic Physician practicing in Nashik, Maharashtra. Having completed my MBBS followed by DDV in Dermatology and a Fellowship in Aesthetic Medicine (FAM) from Mumbai, I established my practice on a commitment to providing evidence-driven, scientifically sound care for skin and hair health.
                 </p>
 
                 <p className="text-base sm:text-[17px] text-black font-medium leading-relaxed text-justify">
-                  I believe healthy skin is the cornerstone of comfort and genuine confidence. Rather than relying on superficial fixes or transient trends, I prioritize root-cause diagnostics, cellular barrier restoration, and bespoke therapeutic plans — backed by 20+ published clinical research contributions and US-FDA-cleared technologies to deliver natural, enduring results.
+                  I believe healthy skin is the cornerstone of comfort and genuine confidence. Rather than relying on superficial fixes or transient trends, I prioritize root-cause diagnostics, cellular barrier restoration, and bespoke therapeutic plans — backed by US-FDA-cleared technologies to deliver natural, enduring results.
                 </p>
 
                 {/* Clean Credentials Badges in High Contrast Dark Black & Primary */}
@@ -183,10 +183,10 @@ const AboutPage = () => {
                     MBBS
                   </span>
                   <span className="text-xs sm:text-sm font-bold text-primary bg-[#FAF0F5] border border-primary/30 px-3.5 py-1 rounded-md">
-                    MD (Dermatology)
+                    DDV (Dermatology)
                   </span>
                   <span className="text-xs sm:text-sm font-bold text-black bg-[#FAF8F7] border border-gray-300 px-3.5 py-1 rounded-md">
-                    Fellowship in Aesthetic Medicine
+                    FAM (Mumbai)
                   </span>
                   <span className="text-xs sm:text-sm font-bold text-black bg-white border border-gray-300 px-3.5 py-1 rounded-md">
                     Nashik, Maharashtra

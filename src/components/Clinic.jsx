@@ -99,6 +99,14 @@ const Clinic = () => {
                     >
                       {doctorData.clinic.phone}
                     </a>
+                    {doctorData.clinic.phoneAlt && (
+                      <a
+                        href={`tel:${doctorData.clinic.phoneAlt.replace(/[^0-9+]/g, '')}`}
+                        className="ml-2 font-display text-base sm:text-lg text-ink hover:text-primary transition-colors duration-300"
+                      >
+                        / {doctorData.clinic.phoneAlt}
+                      </a>
+                    )}
                   </dd>
                 </div>
               </div>

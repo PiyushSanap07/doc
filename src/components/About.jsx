@@ -5,10 +5,10 @@ import SectionLabel from './SectionLabel';
 import doctorAboutImg from '../assets/images/doctor_about.jpeg';
 
 const ABOUT_STATS = [
-  { value: '5+', label: 'Years of Practice' },
+  { value: '8+', label: 'Years of Experience' },
   { value: 'MBBS', label: 'Medical Graduate' },
-  { value: 'MD', label: 'Dermatology' },
-  { value: 'NMC', label: 'Registered Practitioner' },
+  { value: 'DDV', label: 'Dermatology' },
+  { value: 'FAM', label: 'Aesthetic Medicine' },
 ];
 
 const EXPERTISE = [
@@ -62,7 +62,7 @@ const About = () => {
               {doctorData.aboutText}
             </p>
             <p className="text-sm sm:text-base text-muted font-normal leading-[1.85]">
-              With an MD in Dermatology and a Fellowship in Aesthetic Medicine, Dr. Shinde combines
+              With a DDV in Dermatology and a Fellowship in Aesthetic Medicine (FAM) from Mumbai, Dr. Shinde combines
               evidence-based clinical science with a compassionate approach — ensuring every patient
               receives a personalised treatment plan that truly fits their unique skin needs.
             </p>

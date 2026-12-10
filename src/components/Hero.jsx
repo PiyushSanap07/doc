@@ -48,7 +48,7 @@ const Hero = ({ onBookClick }) => {
 
             {/* Credentials */}
             <p className="mt-7 text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-muted-light">
-              MD Dermatology &nbsp;·&nbsp; Fellowship in Aesthetic Medicine
+              MBBS &nbsp;·&nbsp; DDV &nbsp;·&nbsp; FAM (Mumbai)
             </p>
 
             {/* CTA & Phone */}

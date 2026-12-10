@@ -1,8 +1,8 @@
 ﻿export const doctorData = {
   name: "Dr. Neha Shinde",
-  role: "Dermatologist & Aesthetic Physician",
+  role: "Consultant Dermatologist | Cosmetologist | Trichologist | Aesthetic Physician",
   eyebrow: "SKIN • HAIR • AESTHETICS • WELLNESS",
-  tagline: "Healthy skin isn’t just about appearance, it’s about confidence, comfort and well-being. I’m here to help you achieve all three.",
+  tagline: "Experience bespoke skin rejuvenation, clinical expertise, and advanced non-surgical aesthetics tailored to unveil your natural radiance.",
   aboutTagline: "Medicine with knowledge. Care with purpose.",
   aboutText: "I am Dr. Neha Shinde, a Dermatologist and Aesthetic Physician in Nashik with a passion for helping people feel confident in their skin. My approach is based on evidence-based medicine, personalized treatment plans and compassionate care.",
   
@@ -19,20 +19,20 @@
     {
       id: "mbbs",
       title: "MBBS",
-      subtitle: "[ADD MBBS INSTITUTION]",
+      subtitle: "Bachelor of Medicine & Surgery",
       icon: "GraduationCap"
     },
     {
-      id: "md",
-      title: "MD",
-      subtitle: "Dermatology",
+      id: "ddv",
+      title: "DDV",
+      subtitle: "Diploma in Dermatology & Venereology",
       icon: "Stethoscope"
     },
     {
-      id: "exp",
-      title: "5+ Years",
-      subtitle: "Experience",
-      icon: "Briefcase"
+      id: "fam",
+      title: "FAM",
+      subtitle: "Fellowship in Aesthetic Medicine (Mumbai)",
+      icon: "Award"
     }
   ],
 
@@ -78,27 +78,21 @@
   qualifications: [
     {
       degree: "MBBS",
-      institution: "[ADD MBBS INSTITUTION]",
-      period: "2012 – 2017",
+      institution: "Bachelor of Medicine & Surgery",
+      period: "Medical Graduate",
       icon: "GraduationCap"
     },
     {
-      degree: "MD (Dermatology)",
-      institution: "[ADD MD INSTITUTION]",
-      period: "2018 – 2021",
+      degree: "DDV",
+      institution: "Diploma in Dermatology & Venereology",
+      period: "Dermatology",
       icon: "Stethoscope"
     },
     {
-      degree: "Fellowship",
-      institution: "Aesthetic Dermatology",
-      period: "2021 – 2022",
+      degree: "FAM",
+      institution: "Fellowship in Aesthetic Medicine",
+      period: "Mumbai",
       icon: "Award"
-    },
-    {
-      degree: "Certification",
-      institution: "Laser & Aesthetic Medicine",
-      period: "2022",
-      icon: "BadgeCheck"
     }
   ],
 
@@ -110,10 +104,10 @@
   ],
 
   stats: [
-    { value: "5+", label: "Years of Experience", icon: "Award" },
-    { value: "MBBS", label: "Medical Graduate", icon: "GraduationCap" },
-    { value: "MD", label: "Dermatology", icon: "Stethoscope" },
-    { value: "NMC", label: "Registered Practitioner", icon: "BadgeCheck" }
+    { value: "8+", label: "Years of Experience", icon: "Award" },
+    { value: "15k+", label: "Happy Patients", icon: "Users" },
+    { value: "30+", label: "Treatments Offered", icon: "Sparkles" },
+    { value: "99%", label: "Satisfaction Rate", icon: "BadgeCheck" }
   ],
 
   achievements: [
@@ -134,10 +128,12 @@
   clinic: {
     name: "Dr Neha Shinde Skin Clinic",
     subtitle: "Dermatologist & Aesthetic Physician in Nashik",
-    address: "'Harit' Building, Meri - Rasbihari Link Rd, near Balimandir-Rasbihari School, next to Pramod Mahajan Garden, Chakradhar Nagar, Saraswati Nagar, Balram Nagar, Nashik, Maharashtra 422003",
+    address: "Near Bali Maharaj Temple, Rasbihari School Road, Saraswati Nagar, Nashik",
     city: "Nashik, Maharashtra",
     hours: "Mon – Sat: As per appointments",
-    phone: "+91 74983 14453",
+    phone: "+91 92268 80770",
+    phoneAlt: "+91 74983 14453",
+    landline: "0253-4043082",
     email: "drnehashinde@gmail.com",
     googleMapUrl: "https://maps.google.com/?q=Harit+Building+Meri+Rasbihari+Link+Rd+Nashik+Maharashtra+422003"
   }
